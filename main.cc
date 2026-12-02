@@ -1,4 +1,4 @@
-#include <iostream>
+ #include <iostream>
 
 int main() {
 
@@ -21,7 +21,7 @@ int main() {
             int ig = int(255.999 * g);
             int ib = int(255.999 * b);
 
-            std::cout << ir << ig << ' ' << '\n';
+            std::cout << ir << ' ' << ig << ' ' << ib << '\n';
         }
     }
 
