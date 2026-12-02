@@ -1,4 +1,4 @@
-#ifndef RAH_H
+#ifndef RAY_H
 
 #define RAY_H
 
