@@ -37,7 +37,7 @@ class sphere : public hittable {
 
     private:
         point3 center;
-        point3 radius;
+        double radius;
 };
 
 #endif
