@@ -18,7 +18,7 @@ void write_color(std::ostream& out, const color& pixel_color) {
     int bbyte = int(255.99 * b);
 
     // write out the pixel color components.
-    out << rbyte << ' ' << gbyte << ' ' << '\n';
+    out << rbyte << ' ' << gbyte << ' ' << bbyte << '\n';
 }
 
 #endif
